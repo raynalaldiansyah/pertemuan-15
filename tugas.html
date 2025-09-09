@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Acak Warna</title>
+  <script>
+     const colors = [
+      "beige",
+      "cyan",
+      "yellow",
+      "pink",
+      "green",
+      "blue",
+      "red",
+      "azure",
+      "gold",
+      "gray",
+      "purple"
+    ];
+
+    function acakWarna() {
+      const warnaAcak = colors[Math.floor(Math.random() * colors.length)];
+      document.body.style.backgroundColor = warnaAcak;
+      alert("Dapat warna " + warnaAcak);
+    }
+  </script>
+  </script>
+</head>
+<body>
+  <h1>Acak Warna</h1>
+  <button onclick="acakWarna()">Gacha</button>
+</body>
+
+
+</html>

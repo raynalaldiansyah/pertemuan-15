@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event</title>
+    <script>
+        function Penjumlahan()  {
+            let strbil1 = document.getElementById("bil_a").value;
+            let strbil2 = document.getElementById("bil_b").value;
+
+            let bil1 = parseInt(strbil1); //untuk mengubah menjadi bilangan bulat
+            let bil2 = parseInt(strbil2);
+            let bilHasil = bil1 + bil2;
+
+            document.getElementById("hasil").innerHTML = bilHasil;
+        }
+
+        function ubahWarna() {
+            let bgColor = document.getElementById("bg-color").value;
+            let txtColor = document.getElementById("text-color").value;
+
+            document.body.style.backgroundColor = bgColor;
+            document.body.style.color = txtColor;
+        }
+    </script>
+</head>
+<body>
+    <h1>Event Handler Javascript</h1>
+    <h2>Kalkulator Penjumlahan</h2>
+    <form>
+        <label for="bil_a">bilangan 1</label>
+        <input type="text" id="bil_a">
+        <br>
+        <label for="bil_b">bilangan 2</label>
+        <input type="text" id="bil_b">
+        <br>
+        <button type="button" onclick="Penjumlahan()">Hitung</button>
+        Hasil Penjumlahan : <span id="hasil"></span>
+    </form>
+
+    <br>
+    <h2>Ubah Warna</h2>
+    <label for="bg-color">Warna latar :</label>
+    <input type="color" id="bg-color" onchange="ubahWarna()"/>
+    <br>
+    <br>
+    <label for="text-color">Warna texs  :</label>
+    <input type="color" id="text-color" onchange="ubahWarna()"/>
+</body>
+</html>
